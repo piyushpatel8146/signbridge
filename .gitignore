@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+__pycache__/
+.ipynb_checkpoints/
+ml/data/raw/*.csv
+ml/data/processed/*.csv
